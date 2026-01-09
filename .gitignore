@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.vscode/
+prediction_plot.png
+*.csv
+.ipynb_checkpoints/
